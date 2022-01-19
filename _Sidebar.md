@@ -5,4 +5,4 @@
  - [[Project Report]]
 
 # Meeting Minutes
- - [[Meeting Minutes Sep 16-22]]
+ - [[September 16 to 22]]
