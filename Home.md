@@ -1,4 +1,4 @@
-# Welcome to the EventManagement wiki!
+## Welcome to the EventManagement wiki!
 
 # Scope of Project
 
