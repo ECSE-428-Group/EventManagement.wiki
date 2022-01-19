@@ -15,3 +15,8 @@ Jessie Tang | 260773469 | zhixuan.tang@mail.mcgill.ca
 Xavier Celestin | 260986379 | xavier.celestin@mail.mcgill.ca
 André Wakil | 260777355 | andre.wakil@mail.mcgill.ca
 
+### Scrum Master - Sprint 1
+Saba Fathi
+
+### Proxy Product Owner - Sprint 1
+----
