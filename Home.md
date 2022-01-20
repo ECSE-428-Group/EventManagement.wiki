@@ -16,5 +16,5 @@ Our project task for this term is to build an event management web application. 
 | Jessie Tang | | |
 | Xavier Celestin | | |
 | André Wakil | | |
-| Alex | | |
+| Alexander Asfar | | |
 
