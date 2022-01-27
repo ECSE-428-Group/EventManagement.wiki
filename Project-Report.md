@@ -14,7 +14,8 @@ Zhanna Klimanova | 260601438 | zhanna.klimanova@mail.mcgill.ca
 Jessie Tang | 260773469 | zhixuan.tang@mail.mcgill.ca
 Xavier Celestin | 260986379 | xavier.celestin@mail.mcgill.ca
 André Wakil | 260777355 | andre.wakil@mail.mcgill.ca
-Alexander Asfar | 260771684 | alexander.asfar@mail.mcgill.ca 
+Alexander Asfar | 260771684 | alexander.asfar@mail.mcgill.ca
+Joyce Tan | 260868304 | joyce.tan@mail.mcgill.ca 
 
 ### Scrum Master - Sprint 1
 Saba Fathi
