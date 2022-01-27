@@ -17,4 +17,5 @@ Our project task for this term is to build an event management web application. 
 | Xavier Celestin | | |
 | André Wakil | | |
 | Alexander Asfar | | |
+| Joyce Tan | Software Engineering | U4
 
