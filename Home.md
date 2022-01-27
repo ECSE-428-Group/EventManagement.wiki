@@ -11,7 +11,7 @@ Our project task for this term is to build an event management web application. 
 | Saba Fathi | Software Engineering | |
 | Parsa Yadollahi | Computer Science | |
 | Charles Wetaski | Mechanical Engineering | |
-| Ziad Jabir | Software Engineering | U2 |
+| Ziad Jabir | Software Engineering | |
 | Zhanna Klimanova | | |
 | Jessie Tang | | |
 | Xavier Celestin | | |
