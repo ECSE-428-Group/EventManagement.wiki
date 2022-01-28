@@ -2,7 +2,7 @@
 
 ### Members Present: Everyone
 
-### Date: Monday, September 17
+### Date: Monday, January 17
 
 ## Goal
 
