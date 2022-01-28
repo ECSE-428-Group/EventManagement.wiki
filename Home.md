@@ -13,7 +13,7 @@ Our project task for this term is to build an event management web application. 
 | Charles Wetaski | Mechanical Engineering | |
 | Ziad Jabir | Software Engineering | |
 | Zhanna Klimanova | | |
-| Jessie Tang | | |
+| Jessie Tang | Electrical Engineering | |
 | Xavier Celestin | | |
 | André Wakil | | |
 | Alexander Asfar | | |
