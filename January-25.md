@@ -7,6 +7,7 @@
 ## Goal
 
 Finalize product backlog
+
 Finalize class diagram
 
 ## Next meeting
