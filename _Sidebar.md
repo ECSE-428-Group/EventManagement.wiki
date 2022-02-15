@@ -9,4 +9,4 @@
  - [[February 1 to 7]]
 
 # SRUM Meeting
- - [[SCRUM Meeting Page]]
+ - [[Sprint A SCRUM Meeting Page]]
