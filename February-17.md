@@ -8,7 +8,7 @@
 
 Go over everyone's progress regarding their task. Consensus over sprint task modification.
 
-Details can be found on [[
+Details can be found on [[Sprint A SCRUM Meeting]] page.
 
 ### Major Decisions
 
