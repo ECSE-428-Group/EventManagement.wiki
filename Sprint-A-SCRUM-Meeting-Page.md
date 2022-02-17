@@ -8,7 +8,7 @@ This page logs the progress of the team over the Sprint A week.
 | Login/Logout Backend | Saba | Feb 17 - Considering moving login implementation to frontend only |
 | Login/Logout Frontend | Saba | |
 | Reset Password Backend/Frontend | Charles | Feb 17 - Added Jakarta Mail dependency, validate email feature, |
-| Edit profile information (password, name) Backend | Charles | Feb 17 - |
+| Edit profile information (password, name) Backend | Charles | Feb 17 - Few Specifications, ongoing|
 | Edit profile information Frontend | Charles | |
 | Create an event (private or public, virtual or in person) Backend | Xavier | Feb 17 - Completed eventController, eventControllerTest, eventService |
 | Create an event (private or public, virtual or in person) Frontend | Xavier | |
