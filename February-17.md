@@ -8,6 +8,8 @@
 
 Go over everyone's progress regarding their task. Consensus over sprint task modification.
 
+Details can be found on [[
+
 ### Major Decisions
 
 Parsa and Jessie will start on a static UI.
