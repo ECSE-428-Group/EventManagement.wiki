@@ -12,4 +12,4 @@
 # SRUM Meeting
  - [[Sprint A SCRUM Meeting Page]]
 
-# SPRINT B
+# SPRINT A
