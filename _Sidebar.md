@@ -2,7 +2,7 @@
 
 # Documentation
 - [[Figma UI Link|https://www.figma.com/file/ubkMnSPebZ4BBsygq5sMbT/WebApp-UI-Model?node-id=0%3A1]]
-- [[Google Drive Link|https://www.figma.com/file/ubkMnSPebZ4BBsygq5sMbT/WebApp-UI-Model?node-id=0%3A1]]
+- [[Google Drive Link|https://drive.google.com/drive/folders/1X6CxQ-Lr8Jj0XO30LeJsHgXO16nkAPic?usp=sharing]]
 
 # Project Report
  - [[Project Report]]
