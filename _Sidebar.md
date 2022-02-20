@@ -12,7 +12,7 @@
  - [[January 16 to 22]]
  - [[January 23 to 30]]
  - [[February 1 to 7]]
- - [[February 14 to 17]]
+ - [[February 14 to 21]]
 
 # SRUM Meeting
  - [[Sprint A SCRUM Meeting Page]]
