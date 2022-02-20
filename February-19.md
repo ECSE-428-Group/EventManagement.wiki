@@ -10,7 +10,7 @@ Standing meeting to check everyone progress for Task
 
 Task progress details can be found on [[Sprint A SCRUM Meeting Page]].
 
-### Major Details
+## Major Details
 
 Parsa will do update account static page (Completed as of Feb 19)
 
