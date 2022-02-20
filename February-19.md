@@ -1,4 +1,4 @@
-## Meeting 6 Minutes
+## Meeting 7 Minutes
 
 ### Members Present: Everyone
 
@@ -10,8 +10,10 @@ Standing meeting to check everyone progress for Task
 
 Task progress details can be found on [[Sprint A SCRUM Meeting Page]].
 
-Parsa will do update account static page
+### Major Details
 
-Xavier bug has been resolved
+Parsa will do update account static page (Completed as of Feb 19)
 
-Ziad bug has been resolved
+Xavier bug has been resolved 3daa501e13b020262d1ec04bb12c8b67f76aa59b
+
+Ziad bug has been resolved 53b357f8938ca859661ea99bbb5d109086b49b34
